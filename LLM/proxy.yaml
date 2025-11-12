@@ -1,0 +1,16 @@
+model_list:
+  - model_name: agent_translation_matcher
+    litellm_params:
+      model: openai/deepseek-chat
+      api_key: "os.environ/DS_API_KEY"
+      api_base: https://api.deepseek.com/v1
+      temperature: 0.1
+      max_tokens: 500
+
+litellm_settings:
+  drop_params: True
+  success_callback: []
+
+general_settings:
+  master_key: sk-1234567890abcdef
+  allow_user_auth: True

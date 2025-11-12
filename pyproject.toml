@@ -1,0 +1,15 @@
+[project]
+name = "translation-extractor"
+version = "0.1.0"
+description = "A tool to extract first complete sentences from source and translated texts"
+dependencies = [
+    "dotenv>=0.9.9",
+    "litellm[proxy]>=1.79.3",
+    "openai>=2.7.2",
+    "python-dotenv>=1.2.1",
+]
+requires-python = ">=3.12"
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
